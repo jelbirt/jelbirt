@@ -21,6 +21,10 @@ Dual B.S. Computer Science and B.B.A. Finance, Worcester State University. IEEE-
 | [AudioFY](https://github.com/jelbirt/AudioFY-Data) | Data sonification: hear your data instead of only seeing it, built as an accessible alternative to visual analysis. The research behind it was published at IEEE CSCI 2023. |
 <!-- PROJECTS:END -->
 
+### Client work
+
+**IceSense** is a hockey coaching platform I built solo under contract for Ice Sense Hockey, LLC: an athlete-facing React Native and Expo mobile app plus a Next.js coach dashboard sharing a PostgreSQL backend, with row-level security enforcing coach, athlete, and parent access boundaries. Scoped, built, and delivered in about four months, then handed over with full IP assignment, which is why there is no repo link here. More detail on [LinkedIn](https://www.linkedin.com/in/jacob-elbirt-34a6b31a2/details/experience/).
+
 ### Working with
 
 Python, SQL (Oracle, SQLite), Java and Spring, TypeScript and React, Rust, Bash and Korn shell, AWS, FastAPI, pandas and NumPy, GitHub Actions, and the Claude API and agentic tooling throughout.
